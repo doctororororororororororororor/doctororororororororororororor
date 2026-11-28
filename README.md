@@ -3,4 +3,4 @@
  ㅤㅤㅤㅤㅤㅤㅤmariogotzefanboy
    ㅤㅤㅤroblox(age group is 13-15) @doctorisaacx , add me if we're moots/friends
 
-ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤ[pronoun](https://pronouns.cc/@doctorisaac) [carrd](https://doctororor.carrd.co)
+ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤ ㅤ[carrd](https://doctororor.carrd.co)
