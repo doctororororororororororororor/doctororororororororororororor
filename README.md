@@ -3,5 +3,5 @@
  ㅤㅤㅤㅤㅤㅤㅤmariogotzefanboy
    ㅤㅤㅤroblox(age group is 13-15) @doctorisaacx , add me if we're moots/friends
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤ[carrd](https://doctororor.carrd.co) nominated as [pt-piddles.jet](https://github.com/piddlesjet) mario gotze
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[carrd](https://doctororor.carrd.co) nominated as [pt-piddles.jet](https://github.com/piddlesjet) mario gotze
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![](https://files.catbox.moe/k9i25h.jpeg)
